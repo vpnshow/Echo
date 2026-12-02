@@ -7,9 +7,9 @@
 > [!NOTE]
 > **30 秒看懂 Echo**
 >
-> [访问官网](https://eoht.net/serve/airport/echo) · [查看套餐与优惠](#echo-vpn-plans) · [查看晚高峰测速](#echo-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+> <a href="https://eoht.net/serve/airport/echo" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐与优惠](#echo-vpn-plans) · [查看晚高峰测速](#echo-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
-> - **最低门槛**：Lite 套餐 80GB/月，年付 ¥96；注册页面列有 5GB/3 小时试用。
+> - **入门套餐**为 Basic，每月 80GB，月付 ¥16，年付 ¥163（约 ¥13.58/月）。
 > - **核心特点**：主打专线中转、多服务器负载均衡和不设节点倍率。
 > - **优惠与场景**：页面列有 8 折码，并提供流媒体支持与多平台客户端。
 >
@@ -20,7 +20,7 @@ Echo 提供专线机场订阅，常见叫法包括“Echo VPN”“Echo 梯子�
 
 ## Echo VPN 官网、试用与优惠入口
 
-**最便宜的订阅有8元 80G/月（年付）。**
+**Basic 年付 ¥163，折合约 ¥13.58/月，每月含 80GB 流量。**
 
 **注册试用: 5GB/3 小时**
 
@@ -32,9 +32,9 @@ Echo 提供专线机场订阅，常见叫法包括“Echo VPN”“Echo 梯子�
 
 ## Echo VPN 怎么样？专线、流媒体与适用人群
 
-**Echo** 由海外团队运营。其采用 **专线中转架构 + 多服务器负载均衡**，不设节点倍率，并支持多用户同时使用。
+**Echo** 由海外团队运营，采用专线中转和多服务器负载均衡，不设节点倍率。四档套餐均标明全 IPLC 专线，同时使用的客户端数量不限。
 
-页面将晚高峰低延迟、低丢包与 99.9% 高可用列为线路保障；节点覆盖香港、台湾、日本、新加坡和美国等地区。实际表现可结合下方中山电信晚高峰截图与自己的本地网络核对。
+页面将晚高峰低延迟、低丢包与 99.99% SLA 列为线路保障；节点覆盖香港、台湾、日本、新加坡和美国等地区。实际表现可结合下方中山电信晚高峰截图与自己的本地网络核对。
 
 - 支持 **Netflix、Disney+、HBO Max、HBO Go、YouTube、Spotify、Hulu、Instagram、X（Twitter）** 等流媒体；
 - 支持 **iOS、Android、Windows、macOS、Linux** 等平台；
@@ -50,17 +50,17 @@ Echo 提供专线机场订阅，常见叫法包括“Echo VPN”“Echo 梯子�
 > [!TIP]
 >
 > - **8折优惠码**：`YNDfPkzi`
-> - 季付**9**折/年付**8**折，配合优惠码后的实时价格以结算页为准
-> - **新手建议**：轻度使用选 **Lite**，日常流媒体与 AI 工具推荐 **Basic / Standard**。
+> - 套餐表列出使用优惠码前的价格，优惠码适用范围和实付金额以结算页为准。
 >
 
-|    套餐类型    |  流量/月  | 月付 | 季付 | 年付 |                                                    套餐购买                                                     |
-|:--------------:|:---------:|:----:|:----:|:----:|:---------------------------------------------------------------------------------------------------------------:|
-|    **Lite**    |  **80G**  | ¥10  | ¥27  | ¥96  | [立即购买](https://eoht.net/serve/airport/echo) |
-|   **Basic**    |  **80G**  | ¥13  | ¥35  | ¥124 | [立即购买](https://eoht.net/serve/airport/echo) |
-|  **Standard**  | **150G**  | ¥19  | ¥51  | ¥182 | [立即购买](https://eoht.net/serve/airport/echo) |
-|  **Premium**   | **300G**  | ¥36  | ¥97  | ¥345 | [立即购买](https://eoht.net/serve/airport/echo) |
-| **Enterprise** | **1500G** | ¥180 |  -   |  -   | [立即购买](https://eoht.net/serve/airport/echo) |
+| 套餐 | 每月流量 | 标称速率上限 | 月付 | 季付 | 年付 | 套餐购买 |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| **Basic** | **80GB** | 1 Gbps | ¥16 | ¥45 | ¥163 | [立即购买](https://eoht.net/serve/airport/echo) |
+| **Standard** | **150GB** | 2.5 Gbps | ¥24 | ¥68 | ¥244 | [立即购买](https://eoht.net/serve/airport/echo) |
+| **Premium** | **300GB** | 4 Gbps | ¥48 | ¥136 | ¥489 | [立即购买](https://eoht.net/serve/airport/echo) |
+| **Enterprise** | **1500GB** | 10 Gbps | ¥200 | — | — | [立即购买](https://eoht.net/serve/airport/echo) |
+
+Basic、Standard 和 Premium 均可半年付。Basic 和 Standard 还可两年付，Basic 可三年付。以上周期的价格可在购买时选择对应周期查看。Enterprise 仅支持月付。
 
 <a id="echo-speed-test"></a>
 
@@ -98,11 +98,13 @@ Echo 提供专线机场订阅，常见叫法包括“Echo VPN”“Echo 梯子�
 
 有。当前页面列有 5GB/3 小时注册试用，可先核对常用地区节点、本地运营商与晚高峰表现；试用规则可能调整，以注册页为准。
 
-<a id="echo-lite-vs-basic"></a>
+<span id="echo-lite-vs-basic"></span>
 
-### Echo VPN 的 Lite 和 Basic 都是 80GB，怎么选？
+<a id="echo-basic-vs-standard"></a>
 
-两者流量均为 80GB：Lite 的年付总额更低，Basic 同时提供月付、季付和年付，付款周期更灵活。可先用注册试用核对常用节点，再按预算与付款周期选择。
+### Echo VPN 的 Basic 和 Standard 怎么选？
+
+每月用量在 80GB 以内可选 Basic，月付 ¥16，标称速率上限为 1 Gbps。需要更多流量或更高速率可选 Standard，月付 ¥24，每月 150GB，标称上限为 2.5 Gbps。
 
 还可比较同样提供低门槛年付套餐的[一翻云](https://eoht.net/serve/airport/1fly)和[二猫云](https://eoht.net/serve/airport/2mao)，并查看[三天测试指南](https://eoht.net/serve/routes/choose-guide)、[Netflix 观影指南](https://eoht.net/streaming/netflix-guide)、[AI 使用指南](https://eoht.net/ai/summary)与[客户端教程](https://eoht.net/serve/antiwall/summary)。
 
