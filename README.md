@@ -1,20 +1,20 @@
 <a id="echo-vpn-review"></a>
 
-# Echo VPN官网注册地址｜真实测速｜价格与套餐详解
+# Echo机场VPN评测：官网入口、注册试用与节点测速
 
 [完整详情与最新套餐](https://eoht.net/serve/airport/echo) · [机场仓库汇总](https://github.com/vpnshow/airport-summary)
 
 > [!NOTE]
 > **30 秒看懂 Echo**
 >
-> <a href="https://eoht.net/serve/airport/echo" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐与优惠](#echo-vpn-plans) · [查看晚高峰测速](#echo-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+> <a href="https://eoht.net/serve/airport/echo" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐与优惠](#echo-vpn-plans) · [查看节点测速](#echo-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
 > - **入门套餐**为 Basic，每月 80GB，月付 ¥16，年付 ¥163（约 ¥13.58/月）。
-> - **核心特点**：主打专线中转、多服务器负载均衡和不设节点倍率。
-> - **优惠与场景**：页面列有 8 折码，并提供流媒体支持与多平台客户端。
+> - **注册试用**：5GB 流量，3 小时有效。可先测试常用地区节点，再选套餐。
+> - **8 折优惠码**：`YNDfPkzi`。购买适用的年付套餐时，按年付标价再打 8 折。
 >
 
-Echo 提供专线机场订阅，常见叫法包括“Echo VPN”“Echo 梯子”和“Echo 机场”。本文整理注册试用、套餐价格，以及代理节点的晚高峰测速记录；想降低首次尝试成本，可先用 5GB/3 小时试用核对本地网络，再按流量与线路表现选择套餐。
+Echo机场采用专线中转和多服务器负载均衡，不设节点倍率。四档套餐按月流量和速率上限区分。下方保留了 2026 年 3 月 13 日 14:46 的中山电信测速，可与试用时的本地网络表现对照。
 
 <a id="echo-official-website"></a>
 
@@ -34,10 +34,10 @@ Echo 提供专线机场订阅，常见叫法包括“Echo VPN”“Echo 梯子�
 
 **Echo** 由海外团队运营，采用专线中转和多服务器负载均衡，不设节点倍率。四档套餐均标明全 IPLC 专线，同时使用的客户端数量不限。
 
-页面将晚高峰低延迟、低丢包与 99.99% SLA 列为线路保障；节点覆盖香港、台湾、日本、新加坡和美国等地区。实际表现可结合下方中山电信晚高峰截图与自己的本地网络核对。
+页面将晚高峰低延迟、低丢包与 99.99% SLA 列为线路保障；节点覆盖香港、台湾、日本、新加坡和美国等地区。下方中山电信截图记录的是下午的节点表现。
 
 - 支持 **Netflix、Disney+、HBO Max、HBO Go、YouTube、Spotify、Hulu、Instagram、X（Twitter）** 等流媒体；
-- 支持 **iOS、Android、Windows、macOS、Linux** 等平台；
+- 支持 **iOS、Android、Windows、macOS、Linux**。取得订阅地址后，可[按设备查看客户端下载与订阅导入方法](https://eoht.net/serve/antiwall/summary)。
 - 页面列有 5GB/3 小时试用，可用于购买前核对常用节点；
 - 套餐从 80GB 到 1500GB，可按月流量选择。
 
@@ -50,7 +50,7 @@ Echo 提供专线机场订阅，常见叫法包括“Echo VPN”“Echo 梯子�
 > [!TIP]
 >
 > - **8折优惠码**：`YNDfPkzi`
-> - 套餐表列出使用优惠码前的价格，优惠码适用范围和实付金额以结算页为准。
+> - 套餐表列出用码前的标价。年付套餐使用该码按年付价再打 8 折，Enterprise 仅支持月付。
 >
 
 | 套餐 | 每月流量 | 标称速率上限 | 月付 | 季付 | 年付 | 套餐购买 |
@@ -106,7 +106,7 @@ Basic、Standard 和 Premium 均可半年付。Basic 和 Standard 还可两年�
 
 每月用量在 80GB 以内可选 Basic，月付 ¥16，标称速率上限为 1 Gbps。需要更多流量或更高速率可选 Standard，月付 ¥24，每月 150GB，标称上限为 2.5 Gbps。
 
-还可比较同样提供低门槛年付套餐的[一翻云](https://eoht.net/serve/airport/1fly)和[二猫云](https://eoht.net/serve/airport/2mao)，并查看[三天测试指南](https://eoht.net/serve/routes/choose-guide)、[Netflix 观影指南](https://eoht.net/streaming/netflix-guide)、[AI 使用指南](https://eoht.net/ai/summary)与[客户端教程](https://eoht.net/serve/antiwall/summary)。
+还可比较同样提供低门槛年付套餐的[一翻云](https://eoht.net/serve/airport/1fly)和[二猫云](https://eoht.net/serve/airport/2mao)，并查看[三天测试指南](https://eoht.net/serve/routes/choose-guide)、[Netflix 观影指南](https://eoht.net/streaming/netflix-guide)与[AI 使用指南](https://eoht.net/ai/summary)。
 
 [立即试用或购买 Echo 套餐](https://eoht.net/serve/airport/echo)
 
