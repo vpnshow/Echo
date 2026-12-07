@@ -14,7 +14,7 @@
 > - **8 折优惠码**：`YNDfPkzi`。购买适用的年付套餐时，按年付标价再打 8 折。
 >
 
-Echo机场采用专线中转和多服务器负载均衡，不设节点倍率。四档套餐按月流量和速率上限区分。下方保留了 2026 年 3 月 13 日 14:46 的中山电信测速，可与试用时的本地网络表现对照。
+Echo机场采用专线中转和多服务器负载均衡，不设节点倍率。四档套餐按月流量和速率上限区分。
 
 <a id="echo-official-website"></a>
 
@@ -26,15 +26,13 @@ Echo机场采用专线中转和多服务器负载均衡，不设节点倍率。�
 
 [立即试用或购买 Echo 套餐](https://eoht.net/serve/airport/echo)
 
-**本页汇总 Echo 机场推广注册入口、5GB/3 小时试用、套餐价格、优惠码与测速记录；购买前请以结算页信息为准。**
-
 <a id="echo-airport-overview"></a>
 
 ## Echo VPN 怎么样？专线、流媒体与适用人群
 
 **Echo** 由海外团队运营，采用专线中转和多服务器负载均衡，不设节点倍率。四档套餐均标明全 IPLC 专线，同时使用的客户端数量不限。
 
-页面将晚高峰低延迟、低丢包与 99.99% SLA 列为线路保障；节点覆盖香港、台湾、日本、新加坡和美国等地区。下方中山电信截图记录的是下午的节点表现。
+页面将晚高峰低延迟、低丢包与 99.99% SLA 列为线路保障；节点覆盖香港、台湾、日本、新加坡和美国等地区。
 
 - 支持 **Netflix、Disney+、HBO Max、HBO Go、YouTube、Spotify、Hulu、Instagram、X（Twitter）** 等流媒体；
 - 支持 **iOS、Android、Windows、macOS、Linux**。取得订阅地址后，可[按设备查看客户端下载与订阅导入方法](https://eoht.net/serve/antiwall/summary)。
@@ -65,22 +63,6 @@ Basic、Standard 和 Premium 均可半年付。Basic 和 Standard 还可两年�
 <a id="echo-speed-test"></a>
 
 ## Echo VPN 专线、流媒体解锁与测速记录
-
-### 历史截图的文字结果
-
-来源为本页已有的 FFQ.LA / MiaoKo 测速与常规流媒体截图。图中时间为 **2026-03-13 14:46:05（CST）**，环境标注华南中山电信 1Gbps，工具为喵速 5.0.0-beta8，4 线程；该时间属于下午，不能作为晚高峰测试。
-
-下表摘录部分节点，保留原图的速度单位，未换算为 Mbps；完整记录见下方原图。
-
-| 节点（截图摘录） | TLS RTT | HTTPS 延迟 | 平均速度（原图单位） | 最高速度（原图单位） | 其他记录 |
-| --- | --- | --- | --- | --- | --- |
-| 香港01 | 151ms | 430ms | 96.67MB | 104.41MB | Netflix / Disney+：HK；ChatGPT：TW |
-| 香港02 | 74ms | 228ms | 70.55MB | 101.98MB | Netflix / Disney+：HK；ChatGPT：N/A |
-| 台湾04 | 62ms | 160ms | 10.97MB | 12.75MB | Netflix / Disney+ / ChatGPT：TW |
-| 日本01 | 81ms | 194ms | 51.46MB | 58.95MB | Netflix / Disney+：HK；ChatGPT：JP |
-| 新加坡01 | 67ms | 212ms | 80.99MB | 100.98MB | BiliBili：失败；ChatGPT：SG |
-
-节点名称与平台识别地区可能不同；N/A 和失败均保留原意，不表示全平台解锁。记录只反映当时该节点的检测结果。
 
 ![Echo 拓扑图](https://i.eoht.net/airport/echo_analyze.webp)
 
