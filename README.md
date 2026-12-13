@@ -10,8 +10,8 @@
 > <a href="https://eoht.net/serve/airport/echo" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐与优惠](#echo-vpn-plans) · [查看节点测速](#echo-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
 > - **入门套餐**为 Basic，每月 80GB，月付 ¥16，年付 ¥163（约 ¥13.58/月）。
-> - **注册试用**：5GB 流量，3 小时有效。可先测试常用地区节点，再选套餐。
 > - **8 折优惠码**：`YNDfPkzi`。购买适用的年付套餐时，按年付标价再打 8 折。
+> - **注册试用**：5GB 流量，3 小时有效。可先测试常用地区节点，再选套餐。
 >
 
 Echo机场采用专线中转和多服务器负载均衡，不设节点倍率。四档套餐按月流量和速率上限区分。
